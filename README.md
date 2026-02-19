@@ -1,1 +1,1 @@
-https://stefancirkovic.github.io/Stefan-s-Web-Shop/#
+https://stefancirkovic.github.io/Stefan-Cirkovic-Web-Shop/index.html
