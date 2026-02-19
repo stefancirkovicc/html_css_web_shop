@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link
+			href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+			rel="stylesheet"
+			integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+			crossorigin="anonymous"
+		/>
+
+		<link
+			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+			rel="stylesheet"
+		/>
+		<style>
+			.fixed-image {
+				width: 100%;
+				height: 200px;
+				object-fit: cover;
+				border-radius: 10px;
+			}
+		</style>
+
+		<style>
+			@keyframes pulse {
+				0% {
+					transform: scale(1);
+				}
+				50% {
+					transform: scale(1.2);
+				}
+				100% {
+					transform: scale(1);
+				}
+			}
+
+			.pulsing-logo {
+				animation: pulse 1.5s ease-in-out infinite;
+			}
+		</style>
+		<style>
+			@keyframes rotateVertical {
+				0% {
+					transform: rotateY(0deg);
+				}
+
+				100% {
+					transform: rotateY(360deg);
+				}
+			}
+
+			.rotating-text {
+				display: inline-block;
+				animation: rotateVertical 6s infinite;
+				transform-origin: center;
+			}
+
+			.container {
+				text-align: center;
+				width: 100%;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="container">
+			<nav class="navbar navbar-expand-lg navbar-light bg-light">
+				<div class="container-fluid">
+					<a
+						class="navbar-brand"
+						href="file:///C:/Users/stefan/OneDrive/Desktop/HTML%20&%20CSS/Domaci%2017/index.html#"
+					>
+						<i
+							class="fa-brands fa-squarespace pulsing-logo"
+							style="font-size: 60px"
+						></i>
+					</a>
+					<button
+						class="navbar-toggler"
+						type="button"
+						data-bs-toggle="collapse"
+						data-bs-target="#navbarNav"
+						aria-controls="navbarNav"
+						aria-expanded="false"
+						aria-label="Toggle navigation"
+					>
+						<span class="navbar-toggler-icon"></span>
+					</button>
+					<div class="collapse navbar-collapse" id="navbarNav">
+						<ul class="navbar-nav ms-auto gap-3">
+							<li class="nav-item">
+								<a
+									class="nav-link active text-black"
+									href="file:///C:/Users/stefan/OneDrive/Desktop/HTML%20&%20CSS/Domaci%2017/index.html#"
+									>Home</a
+								>
+							</li>
+							<li class="nav-item">
+								<a
+									class="nav-link text-black"
+									href="file:///C:/Users/stefan/OneDrive/Desktop/HTML%20&%20CSS/Domaci%2017/store.html"
+									>Store</a
+								>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link text-black" href="#">About</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link text-black" href="#">Blog</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link text-black" href="#">Point Of Sale</a>
+							</li>
+							<li class="nav-item">
+								<a href="#" class="nav-link text-black">
+									<i
+										class="fas fa-cart-shopping transition-transform transform-hover"
+										style="transition: transform 0.5s ease"
+									></i>
+								</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</nav>
+
+			<div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+				<div class="carousel-inner">
+					<div
+						class="carousel-item active"
+						style="
+							background-image: url(&quot;https://cdn.pixabay.com/photo/2017/08/01/16/43/hanger-2566555_1280.jpg&quot;);
+							height: 500px;
+							border-radius: 20px;
+							background-size: cover;
+							background-position: center;
+							margin-top: 30px;
+						"
+					>
+						<div
+							class="d-flex justify-content-center align-items-center text-center h-100"
+						>
+							<div>
+								<h1 class="text-white">New Clothing Collection</h1>
+								<a href="#" class="btn btn-primary btn-lg w-50 mt-3"
+									>Shop Now</a
+								>
+							</div>
+						</div>
+					</div>
+
+					<div
+						class="carousel-item"
+						style="
+							background-image: url(&quot;https://cdn.pixabay.com/photo/2022/01/27/00/45/shoes-6970849_640.jpg&quot;);
+							height: 500px;
+							background-size: cover;
+							background-position: center;
+							margin-top: 30px;
+							border-radius: 20px;
+						"
+					>
+						<div
+							class="d-flex justify-content-center align-items-center text-center h-100"
+						>
+							<div>
+								<h1 class="text-white">Exclusive Shoes Collection</h1>
+								<a
+									href="#"
+									class="btn btn-lg w-50 mt-3"
+									style="color: white; background-color: #ff9800"
+									>Shop Now</a
+								>
+							</div>
+						</div>
+					</div>
+
+					<div
+						class="carousel-item"
+						style="
+							background-image: url(&quot;https://cdn.pixabay.com/photo/2018/01/24/19/49/friendship-day-3104635_1280.jpg&quot;);
+							height: 500px;
+							background-size: cover;
+							background-position: center;
+							margin-top: 30px;
+							border-radius: 20px;
+						"
+					>
+						<div
+							class="d-flex justify-content-center align-items-center text-center h-100"
+						>
+							<div>
+								<h1 class="text-white">Exclusive Women's Fashion</h1>
+								<a
+									href="#"
+									class="btn btn-lg w-50 mt-3"
+									style="color: white; background-color: #795548"
+									>Shop Now</a
+								>
+							</div>
+						</div>
+					</div>
+				</div>
+				<button
+					class="carousel-control-prev"
+					type="button"
+					data-bs-target="#heroCarousel"
+					data-bs-slide="prev"
+				>
+					<span class="carousel-control-prev-icon" aria-hidden="true"></span>
+					<span class="visually-hidden">Previous</span>
+				</button>
+				<button
+					class="carousel-control-next"
+					type="button"
+					data-bs-target="#heroCarousel"
+					data-bs-slide="next"
+				>
+					<span class="carousel-control-next-icon" aria-hidden="true"></span>
+					<span class="visually-hidden">Next</span>
+				</button>
+			</div>
+
+			<div class="container my-5">
+				<h2 class="text-center mt-5 mb-5 rotating-text">New Arrivals</h2>
+				<div class="row">
+					<div class="col-md-4 text-center">
+						<div class="card">
+							<a href="productpageblacksuit.html">
+								<img
+									src="https://cdn.pixabay.com/photo/2017/08/28/02/58/suit-2688310_1280.jpg"
+									class="card-img-top"
+									alt="Product 1"
+								/>
+							</a>
+							<div class="card-body">
+								<h5 class="card-title">Tom Ford Black Suit</h5>
+								<p class="card-text">$250.00</p>
+							</div>
+						</div>
+					</div>
+
+					<div class="col-md-4 text-center">
+						<div class="card">
+							<a href="productpagenavybluesuit.html">
+								<img
+									src="https://cdn.pixabay.com/photo/2017/08/28/02/59/suit-2688317_1280.jpg"
+									class="card-img-top"
+									alt="Product 2"
+								/>
+							</a>
+							<div class="card-body">
+								<h5 class="card-title">Tom Ford Navy Blue Suit</h5>
+								<p class="card-text">$350.00</p>
+							</div>
+						</div>
+					</div>
+
+					<div class="col-md-4 text-center">
+						<div class="card">
+							<a href="productpagebluesuit.html">
+								<img
+									src="https://cdn.pixabay.com/photo/2017/08/27/05/33/suit-2685226_1280.jpg"
+									class="card-img-top"
+									alt="Product 3"
+								/>
+							</a>
+							<div class="card-body">
+								<h5 class="card-title">Tom Ford Blue Suit</h5>
+								<p class="card-text">$450.00</p>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="text-center mt-4">
+					<a
+						href="file:///C:/Users/stefan/OneDrive/Desktop/HTML%20&%20CSS/Domaci%2017/store.html"
+						class="btn btn-primary btn-lg"
+						style="width: 220px; border-radius: 40px"
+						>View More</a
+					>
+				</div>
+			</div>
+
+			<div class="container my-5">
+				<div class="row text-center">
+					<div class="col-md-4 mt-5">
+						<div class="position-relative">
+							<img
+								src="https://cdn.pixabay.com/photo/2017/03/20/15/13/wrist-watch-2159351_1280.jpg"
+								class="img-fluid fixed-image"
+								alt="Accessories"
+							/>
+							<div
+								class="position-absolute top-50 start-50 translate-middle text-white"
+							>
+								<h3 class="fw-bold">Accessories</h3>
+							</div>
+						</div>
+						<a href="productpage.html">
+							<button class="btn btn-outline-primary mt-3 rounded-pill">
+								View More
+							</button>
+						</a>
+					</div>
+
+					<div class="col-md-4 mt-5">
+						<div class="position-relative">
+							<img
+								src="https://cdn.pixabay.com/photo/2021/03/08/12/31/oxford-shoes-6078993_1280.jpg"
+								class="img-fluid fixed-image"
+								alt="Shoes"
+							/>
+							<div
+								class="position-absolute top-50 start-50 translate-middle text-white"
+							>
+								<h3 class="fw-bold">Shoes</h3>
+							</div>
+						</div>
+						<a href="productpage.html">
+							<button class="btn btn-outline-primary mt-3 rounded-pill">
+								View More
+							</button>
+						</a>
+					</div>
+
+					<div class="col-md-4 mt-5">
+						<div class="position-relative">
+							<img
+								src="https://cdn.pixabay.com/photo/2015/04/09/11/19/suit-714357_1280.jpg"
+								class="img-fluid fixed-image"
+								alt="Jackets"
+							/>
+							<div
+								class="position-absolute top-50 start-50 translate-middle text-white"
+							>
+								<h3 class="fw-bold">Jackets</h3>
+							</div>
+						</div>
+						<a href="productpage.html">
+							<button class="btn btn-outline-primary mt-3 rounded-pill">
+								View More
+							</button>
+						</a>
+					</div>
+
+					<div class="col-md-4 mt-5">
+						<div class="position-relative">
+							<img
+								src="https://cdn.pixabay.com/photo/2014/08/26/21/49/jeans-428614_640.jpg"
+								class="img-fluid fixed-image"
+								alt="Pants"
+							/>
+							<div
+								class="position-absolute top-50 start-50 translate-middle text-white"
+							>
+								<h3 class="fw-bold">Pants</h3>
+							</div>
+						</div>
+						<a href="productpage.html">
+							<button class="btn btn-outline-primary mt-3 rounded-pill">
+								View More
+							</button>
+						</a>
+					</div>
+
+					<div class="col-md-4 mt-5">
+						<div class="position-relative">
+							<img
+								src="https://cdn.pixabay.com/photo/2015/09/23/03/07/menswear-952835_1280.jpg"
+								class="img-fluid fixed-image"
+								alt="Belts"
+							/>
+							<div
+								class="position-absolute top-50 start-50 translate-middle text-white"
+							>
+								<h3 class="fw-bold text-blue">Belts</h3>
+							</div>
+						</div>
+						<a href="productpage.html">
+							<button class="btn btn-outline-primary mt-3 rounded-pill">
+								View More
+							</button>
+						</a>
+					</div>
+
+					<div class="col-md-4 mt-5">
+						<div class="position-relative">
+							<img
+								src="https://cdn.pixabay.com/photo/2021/11/13/02/34/suit-6790415_640.jpg"
+								class="img-fluid fixed-image"
+								alt="Ties"
+							/>
+							<div
+								class="position-absolute top-50 start-50 translate-middle text-white"
+							>
+								<h3 class="fw-bold">Ties</h3>
+							</div>
+						</div>
+						<a href="productpage.html">
+							<button class="btn btn-outline-primary mt-3 rounded-pill">
+								View More
+							</button>
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<footer
+			class="text-white pt-5 pb-3"
+			style="
+				background-image: url(&quot;https://cdn.pixabay.com/photo/2016/11/29/04/15/fence-1868503_1280.jpg&quot;);
+				background-size: cover;
+				background-position: center;
+				background-color: rgb(0 14 91);
+			"
+		>
+			<div class="container">
+				<div class="row">
+					<div class="col-lg-4 col-md-6 mb-4">
+						<h5>Contact Us</h5>
+						<p>Email: support@newbrand.com</p>
+						<p>Phone: +123 456 789</p>
+						<p>Address: 123 Winston Churchill, London</p>
+					</div>
+
+					<div class="col-lg-4 col-md-6 mb-4">
+						<h5>Customer Support</h5>
+						<ul class="list-unstyled">
+							<li><a href="#" class="text-white">FAQ</a></li>
+							<li><a href="#" class="text-white">Contact Us</a></li>
+							<li><a href="#" class="text-white">Return Policy</a></li>
+							<li><a href="#" class="text-white">Terms & Conditions</a></li>
+						</ul>
+					</div>
+
+					<div class="col-lg-4 col-md-6 mb-4">
+						<h5>Subscribe</h5>
+						<form class="d-flex flex-column">
+							<input
+								type="email"
+								class="form-control mb-3"
+								placeholder="Your email"
+							/>
+							<button class="btn btn-primary rounded-pill">Subscribe</button>
+						</form>
+
+						<h5 class="mt-4">Follow Us</h5>
+						<div>
+							<a href="#" class="text-white mr-3" style="text-decoration: none">
+								<i class="fab fa-facebook"></i>
+							</a>
+							<a href="#" class="text-white mr-3" style="text-decoration: none">
+								<i class="fab fa-twitter"></i>
+							</a>
+							<a href="#" class="text-white mr-3" style="text-decoration: none">
+								<i class="fab fa-instagram"></i>
+							</a>
+							<a href="#" class="text-white" style="text-decoration: none">
+								<i class="fab fa-youtube"></i>
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="text-center py-3">
+				<p>&copy; 2024 New Brand. All Rights Reserved.</p>
+			</div>
+		</footer>
+
+		<script
+			src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+			integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+			crossorigin="anonymous"
+		></script>
+	</body>
+</html>
